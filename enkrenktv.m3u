@@ -63,8 +63,6 @@ https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
 https://vidsemar.pages.dev/terraluna3/204.mpd
-https://vidio123.mikrofast.web.id/vidio/204/index.mpd
-
 
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOVhHYO36e1moRqJMwjxvi5d-8opXnzzMf-iP9HZlhcYSfuOPT7DpePe0Y2sbrdFv2gFC47Vj858g0Fk9qx_K9UfEOr-VgWUEKzj8XBblH8bNsqViqwJZ5fBFBG1u8DVUIefr8XpHYCbVWxIiBBeGyBo7jM9H012K9SpEkz4i1cD8Z7QW41e3uOMD8fW8/s300/indosiar.png" group-title="Indonesia Lokal",INDOSIAR
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.31.6
@@ -75,9 +73,6 @@ https://vidio123.mikrofast.web.id/vidio/204/index.mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
 https://vidsemar.pages.dev/terraluna3/205.mpd
-https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
-https://vidio123.mikrofast.web.id/vidio/205/index.mpd
-
 
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRYQrNXYz0a7D-Z3VgwLAaRKYOgbkbta-7PS-VAsJLP0iU1y1QCNtnnQgK-HlqjdM0a1DJCGpOwJhMAQoI2MHP5EQu5MXjyZFhMj0lr6ixFq9z4anKT_xxzp3iDZIgKq2-k2OaaIJgYsL80iMRNrQQ7e4XDvL-QU3NrdxhDWW-WYyivcH1MyzgO7nfm-Q/s1600/RCTI.png" group-title="Indonesia Lokal",RCTI (HD)
 #EXTVLCOPT:http-user-agent=android-R+
